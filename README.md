@@ -1,1 +1,3 @@
-Versions of customized production scheduling engineering based on deep reinforcement learning
+基于深度强化学习的定制化生产调度工程版本
+V1.0： 原始版本，工件和机器均固定
+V1.1： 工件和机器均不固定
